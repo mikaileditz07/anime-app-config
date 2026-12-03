@@ -1,3 +1,5 @@
 {
-  "rareAnimesBaseUrl": "https://rareanimes.foo"
+  "rareAnimesBaseUrl": "https://rareanimes.foo",
+  "animeSaltBaseUrl": "https://animesalt.cx",
+  "watchAnimeWorldBaseUrl": "https://watchanimeworld.one"
 }
