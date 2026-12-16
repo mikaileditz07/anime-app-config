@@ -1,6 +1,7 @@
 {
   "rareAnimesBaseUrl": "https://rareanimes.foo",
   "animeSaltBaseUrl": "https://animesalt.cx",
-  "watchAnimeWorldBaseUrl": "https://watchanimeworld.one"
-  "hiAnimeBaseUrl": "https://hianime.ba"
-  }
+  "watchAnimeWorldBaseUrl": "https://watchanimeworld.one",
+  "hiAnimeBaseUrl": "https://hianime.ba",
+  "hdHub4uBaseUrl": "https://new18.hdhub4u.cl"
+}
